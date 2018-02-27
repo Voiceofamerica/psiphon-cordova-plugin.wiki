@@ -1,4 +1,3 @@
-Welcome to the psiphon-cordova-plugin wiki!
 > Note that the information contained on this wiki is for experimental and informational purposes only. Jailbreaking an iOS device will void your devices warrant. Even if you follow all listed instructions here and elsewhere, you may still render your device inoperable (or bricked).
 
 ## How to Jailbreak an iOS device
@@ -7,9 +6,11 @@ Welcome to the psiphon-cordova-plugin wiki!
 3. Execute the program on your iOS device
 
 ### iOS 11
+- Yalu: https://yalujailbreak.org/
 - Electra: https://coolstar.org/electra/
 
 ### iOS 10
+- Yalu: https://yalujailbreak.org/
 - Meridian: https://meridian.sparkes.zone/
 
 ### iOS 9
