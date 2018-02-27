@@ -1,4 +1,4 @@
-> Note that the information contained on this wiki is for experimental and informational purposes only. Jailbreaking an iOS device will void your devices warrant. Even if you follow all listed instructions here and elsewhere, you may still render your device inoperable (or bricked).
+> Note that the information contained on this wiki is for experimental and informational purposes only. Jailbreaking an iOS device will void your device's warrant. Even if you follow all listed instructions here and elsewhere, you may still render your device inoperable (or bricked).
 
 ## How to Jailbreak an iOS device
 1. Download the right jailbreak app (`.ipa`) for your iOS version
